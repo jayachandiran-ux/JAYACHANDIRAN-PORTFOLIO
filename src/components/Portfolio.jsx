@@ -28,15 +28,15 @@ import {
 } from 'lucide-react'
 
 const profile = {
-  github: '#',
-  linkedin: '#',
+  github: 'https://github.com/jayachandiran-ux',
+  linkedin: 'https://www.linkedin.com/in/jayachandiran-ai-ds/',
   leetcode: 'https://leetcode.com/u/Jayachandiran007/',
   email: 'your.email@example.com',
   resume: 'https://drive.google.com/file/d/1bxiHRdscHkgP5Oc7sSJDq91DHNnwnTrS/view?usp=sharing',
 }
 
 const contactDetails = {
-  linkedin: 'https://linkedin.com/in/jayachandiran-ai-ds',
+  linkedin: 'https://www.linkedin.com/in/jayachandiran-ai-ds/',
   github: 'https://github.com/jayachandiran-ux',
   email: 'jayachandiran068@gmail.com',
 }
@@ -223,9 +223,9 @@ function Hero() {
           <a className="button button--quiet" href="#projects">Explore projects <ArrowDown size={15} /></a>
         </motion.div>
         <div className="hero__socials" aria-label="Social profiles">
-          <a href={profile.github} aria-label="GitHub profile placeholder"><Github size={17} /> GitHub <ArrowUpRight size={13} /></a>
+          <a href={profile.github} target="_blank" rel="noopener noreferrer" aria-label="Open Jayachandiran's GitHub profile in a new tab"><Github size={17} /> GitHub <ArrowUpRight size={13} /></a>
           <span />
-          <a href={profile.linkedin} aria-label="LinkedIn profile placeholder"><Linkedin size={17} /> LinkedIn <ArrowUpRight size={13} /></a>
+          <a href={profile.linkedin} target="_blank" rel="noopener noreferrer" aria-label="Open Jayachandiran's LinkedIn profile in a new tab"><Linkedin size={17} /> LinkedIn <ArrowUpRight size={13} /></a>
           <span />
           <a href={profile.leetcode} target="_blank" rel="noopener noreferrer" aria-label="Open Jayachandiran's LeetCode profile in a new tab"><Braces size={17} /> LeetCode <ArrowUpRight size={13} /></a>
         </div>
